@@ -1,0 +1,13 @@
+[package]
+name = "core"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+cpu = { workspace = true }
+common = { workspace = true }
+ppu = { workspace = true }
+rom = { workspace = true }
+
+winit = { workspace = true }
+pixels = { workspace = true }

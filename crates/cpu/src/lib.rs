@@ -1,5 +1,5 @@
-use gbaemu_common::mem::Memory;
-use gbaemu_rom::Rom;
+use common::mem::Memory;
+use rom::Rom;
 use insrt::{executor::InstrExecutor, Instr};
 use register::CpuRegister;
 

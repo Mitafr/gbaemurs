@@ -1,4 +1,4 @@
-use gbaemu_common::mem::Memory;
+use common::mem::Memory;
 
 #[derive(Debug)]
 pub struct PpuMem {

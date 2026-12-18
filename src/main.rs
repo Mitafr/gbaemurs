@@ -1,4 +1,5 @@
-use gbaemu_core::Core;
+use core::Core;
+
 
 pub fn main() {
     let core = Core::new().unwrap();

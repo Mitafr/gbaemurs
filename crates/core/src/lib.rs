@@ -4,10 +4,10 @@ use std::{
 };
 
 use cart::Cart;
-use gbaemu_common::mem::Memory;
-use gbaemu_cpu::{mem::CpuMemory, Cpu};
-use gbaemu_ppu::Ppu;
-use gbaemu_rom::Rom;
+use common::mem::Memory;
+use cpu::{mem::CpuMemory, Cpu};
+use ppu::Ppu;
+use rom::Rom;
 use renderer::{WinitRenderer, W_HEIGHT, W_WIDTH};
 use winit::event_loop::{ControlFlow, EventLoop};
 
@@ -34,7 +34,7 @@ impl Memory for MemoryBus<'_> {
         }
     }
 
-    fn write(&mut self, address: u16, value: u16) {
+    fn write(&mut self, _address: u16, _value: u16) {
         todo!()
     }
 }

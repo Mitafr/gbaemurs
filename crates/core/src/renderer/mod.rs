@@ -55,7 +55,7 @@ impl ApplicationHandler for WinitRenderer {
                     window.request_redraw();
                     Some(pixels)
                 }
-                Err(err) => {
+                Err(_err) => {
                     event_loop.exit();
                     None
                 }

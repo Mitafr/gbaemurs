@@ -2,7 +2,7 @@ use std::fmt::Display;
 
 use branch::BranchInstr;
 use datap::DataPInstr;
-use gbaemu_common::{print_bits_with_indices, Word};
+use common::{print_bits_with_indices, Word};
 use memory::MemoryInstr;
 use psr::PsrInstr;
 

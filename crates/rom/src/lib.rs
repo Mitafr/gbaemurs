@@ -1,6 +1,6 @@
 use std::{fs, io, ops::Deref, path::Path};
 
-use gbaemu_common::{mem::Memory, Word};
+use common::{mem::Memory, Word};
 
 #[derive(Default, Debug)]
 pub struct Rom {

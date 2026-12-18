@@ -1,7 +1,0 @@
-[package]
-name = "gbaemu-ppu"
-version = "0.1.0"
-edition = "2021"
-
-[dependencies]
-gbaemu-common.workspace = true
